@@ -1,6 +1,6 @@
 # Music data integration tools
 
-This repository contains tools for importing and preprocessing the [Music Listening Histories Dataset (MLHD+)](https://www.cp.jku.at/datasets/MLHD/) and [MusicBrainz](https://musicbrainz.org/) artist metadata.
+This repository contains tools for importing and preprocessing the [Music Listening Histories Dataset (MLHD+)](https://musicbrainz.org/doc/MLHD+) and [MusicBrainz](https://musicbrainz.org/) artist metadata.
 
 ## Environment setup
 
